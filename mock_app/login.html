@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login Page</title>
+  </head>
+  <body>
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Username" /><br /><br />
+    <input type="password" id="password" placeholder="Password" /><br /><br />
+
+    <button id="loginBtn" onclick="login()">Login</button>
+    <br /><br />
+    <a href="forgot_password.html" id="forgotPwdLink">Forgot Password?</a>
+
+    <p id="errorMsg" style="color: red"></p>
+
+    <script>
+      function login() {
+        var user = document.getElementById("username").value;
+        var pass = document.getElementById("password").value;
+
+        if (user === "") {
+          document.getElementById("errorMsg").innerText =
+            "Username is required";
+        } else if (pass === "") {
+          document.getElementById("errorMsg").innerText =
+            "Password is required";
+        } else if (user === "admin" && pass === "admin123") {
+          window.location.href = "dashboard.html";
+        } else {
+          document.getElementById("errorMsg").innerText =
+            "Invalid username or password";
+        }
+      }
+    </script>
+  </body>
+</html>

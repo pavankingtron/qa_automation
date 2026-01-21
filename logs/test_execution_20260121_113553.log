@@ -1,0 +1,27 @@
+2026-01-21 11:35:56,242 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:35:56,281 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:35:56,381 - test_forgot_password - INFO - Submitting forgot password for email=''
+2026-01-21 11:35:56,507 - test_forgot_password - INFO - Received message: Email is required
+2026-01-21 11:36:00,809 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:36:00,842 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:36:00,928 - test_forgot_password - INFO - Submitting forgot password for email='unknown@test.com'
+2026-01-21 11:36:01,064 - test_forgot_password - INFO - Received message: Email not registered
+2026-01-21 11:36:05,341 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:36:05,375 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:36:05,441 - test_forgot_password - INFO - Submitting forgot password for email='admin@test.com'
+2026-01-21 11:36:05,574 - test_forgot_password - INFO - Received message: Password reset link sent
+2026-01-21 11:36:09,973 - test_login - INFO - Launching login page
+2026-01-21 11:36:10,009 - test_login - INFO - Attempting login with username='admin'
+2026-01-21 11:36:10,250 - test_login - INFO - Login successful
+2026-01-21 11:36:14,541 - test_login - INFO - Launching login page
+2026-01-21 11:36:14,573 - test_login - INFO - Attempting login with username='wrong'
+2026-01-21 11:36:14,763 - test_login - ERROR - Login failed with error: Invalid username or password
+2026-01-21 11:36:19,048 - test_login - INFO - Launching login page
+2026-01-21 11:36:19,086 - test_login - INFO - Attempting login with username='admin'
+2026-01-21 11:36:19,280 - test_login - ERROR - Login failed with error: Invalid username or password
+2026-01-21 11:36:23,649 - test_login - INFO - Launching login page
+2026-01-21 11:36:23,684 - test_login - INFO - Attempting login with username=''
+2026-01-21 11:36:23,848 - test_login - ERROR - Login failed with error: Username is required
+2026-01-21 11:36:28,191 - test_login - INFO - Launching login page
+2026-01-21 11:36:28,224 - test_login - INFO - Attempting login with username='admin'
+2026-01-21 11:36:28,395 - test_login - ERROR - Login failed with error: Password is required

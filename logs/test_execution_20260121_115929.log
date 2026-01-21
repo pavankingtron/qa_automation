@@ -1,0 +1,27 @@
+2026-01-21 11:59:32,019 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:59:32,053 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:59:32,123 - test_forgot_password - INFO - Submitting forgot password for email=''
+2026-01-21 11:59:32,245 - test_forgot_password - INFO - Received message: Email is required
+2026-01-21 11:59:37,677 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:59:37,725 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:59:37,793 - test_forgot_password - INFO - Submitting forgot password for email='unknown@test.com'
+2026-01-21 11:59:37,935 - test_forgot_password - INFO - Received message: Email not registered
+2026-01-21 11:59:42,985 - test_forgot_password - INFO - Opening login page
+2026-01-21 11:59:43,017 - test_forgot_password - INFO - Navigating to Forgot Password page
+2026-01-21 11:59:43,108 - test_forgot_password - INFO - Submitting forgot password for email='admin@test.com'
+2026-01-21 11:59:43,263 - test_forgot_password - INFO - Received message: Password reset link sent
+2026-01-21 11:59:48,208 - test_login - INFO - Opening Practice Test Automation login page
+2026-01-21 11:59:52,485 - test_login - INFO - Trying login with username='student'
+2026-01-21 11:59:53,369 - test_login - INFO - Valid login successful
+2026-01-21 11:59:57,859 - test_login - INFO - Opening Practice Test Automation login page
+2026-01-21 12:00:00,853 - test_login - INFO - Trying login with username='student'
+2026-01-21 12:00:01,547 - test_login - ERROR - Login failed with error: Your password is invalid!
+2026-01-21 12:00:06,069 - test_login - INFO - Opening Practice Test Automation login page
+2026-01-21 12:00:08,343 - test_login - INFO - Trying login with username='wronguser'
+2026-01-21 12:00:09,089 - test_login - ERROR - Login failed with error: Your username is invalid!
+2026-01-21 12:00:13,512 - test_login - INFO - Opening Practice Test Automation login page
+2026-01-21 12:00:17,678 - test_login - INFO - Trying login with username=''
+2026-01-21 12:00:18,318 - test_login - ERROR - Login failed with error: Your username is invalid!
+2026-01-21 12:00:22,677 - test_login - INFO - Opening Practice Test Automation login page
+2026-01-21 12:00:25,025 - test_login - INFO - Trying login with username='student'
+2026-01-21 12:00:25,661 - test_login - ERROR - Login failed with error: Your password is invalid!
